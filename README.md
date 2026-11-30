@@ -81,6 +81,7 @@ KPIs shown on the Power BI dashboard, grouped by page:
 | `Supply Chain Cleaning.py` | Python script for data cleaning |
 | `Supply Chain Dataset Cleaned.csv` | Cleaned dataset (34 columns) |
 | `SUPPLY CHAIN.sql` | SQL script for the fact and dimension tables |
+| `Supply Chain Dataset Dimensions.xlsx` | Dimension tables (Product, Supplier, Customer, Location, Logistics, Quality) |
 | `Supply Chain Analytics Dashboard.pbix` | Power BI dashboard |
 | `Supply Chain Analytics Presentation.pdf` | Final project presentation |
 
